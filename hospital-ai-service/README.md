@@ -1,4 +1,4 @@
-# Antigravity Hospital AI Service
+# Hospital AI Service
 
 This is a dedicated Python AI microservice designed to handle real-time patient questions using **RAG (Retrieval-Augmented Generation)** and the **Hugging Face Serverless Inference API** running **Qwen 2.5 7B Instruct**.
 
@@ -22,7 +22,7 @@ This is a dedicated Python AI microservice designed to handle real-time patient 
 
 2. **Configure environment variables** in `.env`:
    ```env
-   HF_TOKEN=hf_hSXqpqETZUrGilccO
+   HF_TOKEN=your_hugging_face_token_here
    HF_MODEL=Qwen/Qwen2.5-7B-Instruct
    ```
 
